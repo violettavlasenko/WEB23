@@ -10,17 +10,24 @@
   <header>
     <div class="brand">
       <img src="images/logo.png" alt="logo">
-      <div style="color:white;font-weight:800;font-size:18px">SlayOrNay</div>
+      <div class="brand-name">SlayOrNay</div>
     </div>
-    <nav>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span>
+    </label>
+
+    <nav class="main-nav">
       <a href="index.html" class="active">Home</a>
       <a href="profile.html">Profile</a>
       <a href="create_post.html">Create</a>
       <a href="about.html">About</a>
       <a href="contacts.html">Contacts</a>
     </nav>
+
     <div class="user-area">
-      <button>Login / Register</button>
+      <button class="login-btn" type="button">Login / Register</button>
     </div>
   </header>
 
@@ -28,7 +35,7 @@
     <div class="layout">
       <main>
         <div class="card">
-          <h2 style="margin-top:0;color:#5a1220">Вітаємо на SlayOrNay</h2>
+          <h2 class="page-title">Вітаємо на SlayOrNay</h2>
           <p class="small">୨ৎ Діліться аутфітами, стежте за креативними користувачами, голосуйте Slay or Nay ୨ৎ</p>
         </div>
 
@@ -48,10 +55,10 @@
               </div>
               <div class="small">Сонячно ───୨ৎ─── Спокій</div>
             </div>
-            <div style="margin-top:8px">мій улюблений аутфіт на весну ❤︎ так, я знаю, що зараз осінь. </div>
+            <div style="margin-top:8px">мій улюблений аутфіт на весну ❤︎ так, я знаю, що зараз осінь </div>
             <div class="vote-row">
-              <button class="vote-btn slay">Slay</button>
-              <button class="vote-btn nay">Nay</button>
+              <button class="vote-btn slay" type="button">Slay</button>
+              <button class="vote-btn nay" type="button">Nay</button>
             </div>
           </div>
         </div>
@@ -74,8 +81,8 @@
             </div>
             <div style="margin-top:8px">вайб? голосуйте slay, якщо так, і nay якщо теж так </div>
             <div class="vote-row">
-              <button class="vote-btn slay">Slay</button>
-              <button class="vote-btn nay">Nay</button>
+              <button class="vote-btn slay" type="button">Slay</button>
+              <button class="vote-btn nay" type="button">Nay</button>
             </div>
           </div>
         </div>
@@ -98,8 +105,8 @@
             </div>
             <div style="margin-top:8px">іду на паті</div>
             <div class="vote-row">
-              <button class="vote-btn slay">Slay</button>
-              <button class="vote-btn nay">Nay</button>
+              <button class="vote-btn slay" type="button">Slay</button>
+              <button class="vote-btn nay" type="button">Nay</button>
             </div>
           </div>
         </div>
@@ -108,16 +115,16 @@
 
       <aside class="right">
         <div class="card">
-          <h4 style="margin-top:0">Following</h4>
+          <h4 class="page-title" style="margin-bottom:0.5rem;">Following</h4>
           <div class="follow-list">
-            <div style="display:flex;align-items:center;margin-bottom:8px">
+            <div class="follow-list-item">
               <img src="images/user1-avatar.png" alt="user">
               <div>
                 <strong style="color:var(--accent)">Jeongin</strong>
                 <div class="small">fashion експерт</div>
               </div>
             </div>
-            <div style="display:flex;align-items:center;margin-bottom:8px">
+            <div class="follow-list-item">
               <img src="images/user2-avatar.png" alt="user">
               <div>
                 <strong style="color:var(--accent)">Christopher</strong>
@@ -128,9 +135,9 @@
         </div>
 
         <div class="card">
-          <h4 style="margin-top:0">Suggested</h4>
+          <h4 class="page-title" style="margin-bottom:0.5rem;">Suggested</h4>
           <div class="follow-list">
-            <div style="display:flex;align-items:center;margin-bottom:8px">
+            <div class="follow-list-item">
               <img src="images/user3-avatar.png" alt="user">
               <div>
                 <strong style="color:var(--accent)">Johnny</strong>

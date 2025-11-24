@@ -1,0 +1,193 @@
+/* css/components.css */
+
+.card {
+  background: var(--glass);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+}
+
+.post-card {
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-media,
+.post-body {
+  width: 100%;
+}
+
+.post-body {
+  padding: 12px;
+  margin-top: 8px;
+}
+
+.post-media img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: contain;
+  display: block;
+}
+
+.post-body {
+  padding: 12px;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.author {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.author img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.vote-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.vote-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 0;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vote-btn.slay {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: white;
+  box-shadow: 0 6px 18px rgba(184, 78, 106, 0.25);
+}
+
+.vote-btn.nay {
+  background: #f3f4f6;
+  color: #111;
+}
+
+.vote-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.follow-button {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: white;
+  border: 0;
+  padding: 8px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(184, 78, 106, 0.25);
+}
+
+.follow-button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-1px) scale(1.02);
+}
+
+.right .card {
+  margin-bottom: 18px;
+}
+
+.follow-list img {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 8px;
+}
+
+.follow-list-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.profile-hero {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.profile-hero img {
+  width: 110px;
+  height: 110px;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.7);
+}
+
+.form-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-secondary {
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 12px;
+  border: 0;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.error-text {
+  font-size: 0.78rem;
+  color: #d62839;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .post-card {
+    grid-template-columns: 1fr; 
+  }
+
+  .post-media img {
+    height: auto;            
+    max-height: 70vh;        
+    object-fit: contain;    
+  }
+}
+
+
+@media (max-width: 520px) {
+  .profile-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

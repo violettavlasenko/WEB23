@@ -10,23 +10,33 @@
   <header>
     <div class="brand">
       <img src="images/logo.png" alt="logo">
-      <div style="color:white;font-weight:800;font-size:18px">SlayOrNay</div>
+      <div class="brand-name">SlayOrNay</div>
     </div>
-    <nav>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span>
+    </label>
+
+    <nav class="main-nav">
       <a href="index.html">Home</a>
       <a href="profile.html">Profile</a>
       <a href="create_post.html">Create</a>
       <a href="about.html" class="active">About</a>
       <a href="contacts.html">Contacts</a>
     </nav>
+
+    <div class="user-area">
+      <button class="login-btn" type="button">Login / Register</button>
+    </div>
   </header>
 
   <div class="wrap">
     <main>
       <div class="card">
-        <h2 style="margin-top:0;color:var(--accent)">About SlayOrNay</h2>
+        <h2 class="page-title">About SlayOrNay</h2>
         <p>
-          <strong>SlayOrNay</strong> — платформа для натхення, креативності
+          <strong>SlayOrNay</strong> — платформа для натхнення, креативності
           та пошуку друзів-поціновувачів фешн індустрії.
         </p>
 
@@ -37,7 +47,7 @@
         </ul>
 
         <p class="small">
-          макет сайту SlayOrNay 
+          макет сайту SlayOrNay
         </p>
       </div>
     </main>

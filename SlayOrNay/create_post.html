@@ -10,43 +10,68 @@
   <header>
     <div class="brand">
       <img src="images/logo.png" alt="logo">
-      <div style="color:white;font-weight:800;font-size:18px">SlayOrNay</div>
+      <div class="brand-name">SlayOrNay</div>
     </div>
-    <nav>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span>
+    </label>
+
+    <nav class="main-nav">
       <a href="index.html">Home</a>
       <a href="profile.html">Profile</a>
       <a href="create_post.html" class="active">Create</a>
       <a href="about.html">About</a>
       <a href="contacts.html">Contacts</a>
     </nav>
+
+    <div class="user-area">
+      <button class="login-btn" type="button">Login / Register</button>
+    </div>
   </header>
 
   <div class="wrap">
     <main>
       <div class="card">
-        <h3 style="margin-top:0">Create a New Outfit</h3>
-        <p class="small">Заванатжте фото свого аутфіту та відмітьте свій настрій та погоду! ₊✩‧₊˚౨ৎ˚₊✩‧₊ </p>
+        <h3 class="page-title">Create a New Outfit</h3>
+        <p class="small">Завантажте фото свого аутфіту та відмітьте свій настрій та погоду! ₊✩‧₊˚౨ৎ˚₊✩‧₊ </p>
         
         <form>
-          <input type="file" accept="image/*" required>
-          <input type="text" placeholder="Caption or outfit description" style="margin-top:10px">
+          <div style="margin-bottom:10px">
+            <label for="outfit-image">Фото аутфіту *</label>
+            <input id="outfit-image" type="file" accept="image/*" required>
+          </div>
+
+          <div style="margin-bottom:10px">
+            <label for="outfit-caption">Caption or outfit description *</label>
+            <input id="outfit-caption" type="text" placeholder="Caption or outfit description" required>
+          </div>
           
-          <select style="margin-top:10px">
-            <option>Сонячно</option>
-            <option>Дощ</option>
-            <option>Хмарно</option>
-            <option>Сніжно</option>
-          </select>
+          <div style="margin-bottom:10px">
+            <label for="weather">Погода *</label>
+            <select id="weather" required>
+              <option value="" disabled selected>Оберіть погоду</option>
+              <option>Сонячно</option>
+              <option>Дощ</option>
+              <option>Хмарно</option>
+              <option>Сніжно</option>
+            </select>
+          </div>
 
-          <select style="margin-top:10px">
-            <option>Радість</option>
-            <option>Спокій</option>
-            <option>Лють</option>
-            <option>Сум</option>
-          </select>
+          <div style="margin-bottom:10px">
+            <label for="mood">Настрій *</label>
+            <select id="mood" required>
+              <option value="" disabled selected>Оберіть настрій</option>
+              <option>Радість</option>
+              <option>Спокій</option>
+              <option>Лють</option>
+              <option>Сум</option>
+            </select>
+          </div>
 
-          <div style="margin-top:14px;text-align:right">
-            <button type="reset" style="background:#fff;border-radius:10px;padding:8px 12px;border:0;cursor:pointer">Скасувати</button>
+          <div class="form-actions">
+            <button class="btn-secondary" type="reset">Скасувати</button>
             <button class="follow-button" type="submit">Опублікувати</button>
           </div>
         </form>
