@@ -27,7 +27,12 @@
     </nav>
 
     <div class="user-area">
-      <button class="login-btn" type="button">Login / Register</button>
+      <button class="login-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+  <img src="images/moon.svg" alt="Toggle theme" id="themeIcon">
+</button>
+      <button class="login-btn" type="button">
+        Login / Register
+      </button>
     </div>
   </header>
 
@@ -35,35 +40,46 @@
     <main>
       <div class="card">
         <h2 class="page-title">Contact Us</h2>
-        <p>Маєте питання або пропозиції? Звертайтеся до нас за електронними адресами:</p>
+
+        <p>Маєте питання або пропозиції? Напишіть нам:</p>
         <p>vlasenko.violetta@lll.kpi.ua</p>
         <p>bondarieva.anastasiia@lll.kpi.ua</p>
-        <p>або заповніть форму:</p>
 
-        <form>
+        <form id="contactForm">
           <div style="margin-bottom:10px">
             <label for="contact-name">Name *</label>
-            <input id="contact-name" type="text" placeholder="Name" required>
+            <input id="contact-name" type="text" required>
+            <div class="error-text"></div>
           </div>
 
           <div style="margin-bottom:10px">
             <label for="contact-email">Email *</label>
-            <input id="contact-email" type="email" placeholder="Email" required>
+            <input id="contact-email" type="email" required>
+            <div class="error-text"></div>
           </div>
 
           <div style="margin-bottom:10px">
             <label for="contact-message">Your message *</label>
-            <textarea id="contact-message" rows="4" placeholder="Your message..." required></textarea>
+            <textarea id="contact-message" rows="4" required></textarea>
+            <div class="error-text"></div>
           </div>
 
           <div class="form-actions">
-            <button class="follow-button" type="submit">Надіслати</button>
+            <button class="follow-button" type="submit">
+              Надіслати
+            </button>
           </div>
         </form>
+
+        <div id="formSuccess">
+          Дякуємо за фідбек, форма успішно надіслана!
+            </div>
       </div>
     </main>
 
     <footer>© 2025 SlayOrNay</footer>
   </div>
+
+  <script src="./js/main.js"></script>
 </body>
 </html>

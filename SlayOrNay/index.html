@@ -28,6 +28,9 @@
 
     <div class="user-area">
       <button class="login-btn" type="button">Login / Register</button>
+      <button class="login-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+  <img src="images/moon.svg" alt="Toggle theme" id="themeIcon">
+</button>
     </div>
   </header>
 
@@ -39,7 +42,15 @@
           <p class="small">୨ৎ Діліться аутфітами, стежте за креативними користувачами, голосуйте Slay or Nay ୨ৎ</p>
         </div>
 
-        <!-- Post 1 -->
+  <div class="card outfit-picker">
+    <h3 class="page-title">Рандомний аутфіт за погодою:</h3>
+    <div class="outfit-result" id="outfitResult" hidden>
+      <p class="small" id="weatherInfo"></p>
+      <img id="outfitImage" alt="Suggested outfit">
+    </div>
+</div>
+
+
         <div class="post-card">
           <div class="post-media">
             <img src="images/outfit1.jpg" alt="outfit example">
@@ -63,7 +74,6 @@
           </div>
         </div>
 
-        <!-- Post 2 -->
         <div class="post-card">
           <div class="post-media">
             <img src="images/outfit2.jpg" alt="outfit example">
@@ -87,7 +97,6 @@
           </div>
         </div>
 
-        <!-- Post 3 -->
         <div class="post-card">
           <div class="post-media">
             <img src="images/outfit3.jpg" alt="outfit example">
@@ -151,5 +160,6 @@
 
     <footer>© 2025 SlayOrNay</footer>
   </div>
+  <script src="./js/main.js"></script>
 </body>
 </html>

@@ -1,9 +1,9 @@
 /* css/base.css */
 :root {
-  --bg1: #f7d6dd;
+  --bg1: #ecacba;
   --bg2: #c86b7e;
   --card: #fff;
-  --accent: #b84e6a;
+  --accent: #9f3d57;
   --accent-2: #e89fb0;
   --muted: #6b6b6b;
   --glass: rgba(255, 255, 255, 0.85);
@@ -146,12 +146,28 @@ input:required:invalid,
 textarea:required:invalid,
 select:required:invalid {
   border-color: #d62839;
-  box-shadow: 0 0 0 1px rgba(214, 40, 57, 0.25);
+  box-shadow: 0 0 0 1px rgba(160, 82, 90, 0.941);
 }
 
 input:required:valid,
 textarea:required:valid,
 select:required:valid {
-  border-color: rgba(0, 0, 0, 0.12);
+  border-color: rgba(88, 32, 52, 0.726);
   box-shadow: none;
 }
+
+body.dark-theme {
+  --bg1: #5e2e46;  
+  --bg2: #2c0e1d;  
+  --card: #2c0e1d;    
+  --accent: #d56992;
+  --accent-2: #861f4d;
+  --muted: #999;
+  --glass: rgba(217, 133, 166, 0.85);
+  color: #eee;      
+}
+
+body.dark-theme::before {
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+}
+

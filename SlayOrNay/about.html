@@ -27,7 +27,12 @@
     </nav>
 
     <div class="user-area">
-      <button class="login-btn" type="button">Login / Register</button>
+     <button class="login-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+  <img src="images/moon.svg" alt="Toggle theme" id="themeIcon">
+</button>
+      <button class="login-btn" type="button">
+        Login / Register
+      </button>
     </div>
   </header>
 
@@ -40,11 +45,17 @@
           та пошуку друзів-поціновувачів фешн індустрії.
         </p>
 
-        <ul>
-          <li>Постіть свої найкращі (або не дуже) образи ₍^. .^₎Ⳋ </li>
-          <li>Голосуйте за аутфіти інших — Slay or Nay ୨ৎ </li>
+        <button id="showMoreBtn" class="btn-secondary" type="button">
+          Показати більше
+        </button>
+
+        <div id="hiddenText" style="display:none; margin-top:10px;">
+           <ul>
+          <li>Постіть свої найкращі (або не дуже) образи ₍^. .^₎Ⳋ</li>
+          <li>Голосуйте за аутфіти інших — Slay or Nay ୨ৎ</li>
           <li>Шукайте натхнення та нові ідеї!</li>
         </ul>
+        </div>
 
         <p class="small">
           макет сайту SlayOrNay
@@ -54,5 +65,7 @@
 
     <footer>© 2025 SlayOrNay</footer>
   </div>
+
+  <script src="./js/main.js"></script>
 </body>
 </html>
